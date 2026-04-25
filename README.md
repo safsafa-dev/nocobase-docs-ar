@@ -1,20 +1,20 @@
-# NocoBase Documentation - ar
+# توثيق NocoBase - العربية
 
-This repository contains the ar translation of NocoBase documentation.
+يحتوي هذا المستودع على الترجمة العربية لتوثيق NocoBase.
 
-## Development
+## التطوير
 
 ```bash
 pnpm install
 pnpm dev
 ```
 
-## Contributing
+## المساهمة
 
-1. Fork this repository
-2. Make your changes
-3. Submit a Pull Request
+1. قم بعمل Fork لهذا المستودع
+2. أجرِ التعديلات اللازمة
+3. أرسل Pull Request
 
-## License
+## الرخصة
 
-Same as the main NocoBase repository.
+نفس رخصة مستودع NocoBase الرئيسي.
